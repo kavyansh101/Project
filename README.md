@@ -203,8 +203,8 @@ Conversational-IVR-Modernization-Framework/
 ### 1️⃣ Clone the repo
 
 ```bash
-git clone https://github.com/dev-sharma-ui/Conversational-IVR-Modernization-Framework.git
-cd Conversational-IVR-Modernization-Framework
+git clone https://github.com/kavyansh101/Project.git
+cd Project
 ```
 
 ### 2️⃣ Create a virtual environment
@@ -600,7 +600,7 @@ git push origin feature/your-feature-name
 |-------|--------|-------|
 | Sessions lost on server restart | 🟡 Known | In-memory store — Redis/PostgreSQL planned |
 | BART model slow on first load | 🟡 Known | ~30s cold start; subsequent calls are fast |
-| CORS set to `*` | 🟡 Dev only | Restrict `allow_origins` before production deploy |
+| CORS set to `*` | 🟡 Kavyansh only | Restrict `allow_origins` before production deploy |
 
 ---
 

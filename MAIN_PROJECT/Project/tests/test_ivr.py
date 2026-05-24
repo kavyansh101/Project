@@ -325,12 +325,12 @@ class TestIntegrationSessionManagement:
 
     def test_get_session_info_after_start(self):
         """GET /ivr/session/{id} should return session state after creation."""
-        start = client.post("/ivr/start", json={"caller_name": "Dev"})
+        start = client.post("/ivr/start", json={"caller_name": "Kavyansh"})
         sid = start.json()["session_id"]
         resp = client.get(f"/ivr/session/{sid}")
         assert resp.status_code == 200
         data = resp.json()
-        assert data["caller_name"] == "Dev"
+        assert data["caller_name"] == "Kavyansh"
         assert data["state"] == "welcome" or data["state"] == "collecting_info"
 
     def test_delete_session_removes_it(self):

@@ -9,7 +9,7 @@ FIXES APPLIED vs original:
   3. Audio endpoint accepts both query param and form field for session_id
   4. Proper HTTP status codes on all errors
   5. Server startup pre-warms models in background (no cold-start hang on first request)
-  6. CORS locked to localhost for dev (easy to change for prod)
+  6. CORS locked to localhost for kavyansh (easy to change for prod)
   7. Added /ivr/health endpoint to check model status
 
 Run: uvicorn main:app --reload --port 8000
